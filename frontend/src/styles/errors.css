@@ -1,0 +1,65 @@
+/* ============================================
+   Error / Not Found Page
+   ============================================ */
+
+.error-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - var(--navbar-h));
+  background: var(--bg-body);
+  padding: 2rem;
+}
+
+.error-content {
+  text-align: center;
+  padding: 2.5rem;
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-light);
+  max-width: 480px;
+  animation: slideInUp 0.45s var(--ease);
+}
+
+.error-code {
+  font-size: 4.5rem;
+  color: var(--primary);
+  font-weight: 800;
+  margin: 0;
+  line-height: 1;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.03em;
+}
+
+.error-content h2 {
+  font-size: 1.5rem;
+  color: var(--text);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.error-content p {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 768px) {
+  .error-code {
+    font-size: 3.5rem;
+  }
+
+  .error-content h2 {
+    font-size: 1.25rem;
+  }
+
+  .error-content p {
+    font-size: 0.875rem;
+  }
+
+  .error-content {
+    padding: 1.75rem;
+  }
+}
